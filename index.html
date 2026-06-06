@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>臭宝 · 24岁生日快乐 ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+font-family:"Microsoft YaHei",sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+height:100vh;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+}
+
+.bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(0.5);
+}
+
+.content{
+position:relative;
+z-index:10;
+padding:20px;
+max-width:800px;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.2rem;
+line-height:2;
+}
+
+.days{
+font-size:2.5rem;
+color:#FFD700;
+margin:20px 0;
+font-weight:bold;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff4d6d;
+border-radius:30px;
+color:white;
+text-decoration:none;
+font-size:18px;
+margin-top:30px;
+}
+
+#giftBox{
+display:none;
+font-size:30px;
+margin-top:25px;
+color:#ffb3c1;
+}
+
+.star{
+position:fixed;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-100px);
+}
+}
+
+.shooting-star{
+position:fixed;
+width:2px;
+height:120px;
+background:linear-gradient(to bottom,#fff,transparent);
+transform:rotate(45deg);
+pointer-events:none;
+animation:shoot 3s linear infinite;
+}
+
+@keyframes shoot{
+
+0%{
+transform:translate(-200px,-200px) rotate(45deg);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+100%{
+transform:translate(120vw,120vh) rotate(45deg);
+opacity:0;
+}
+
+}
+
+.firework{
+position:fixed;
+width:6px;
+height:6px;
+border-radius:50%;
+background:white;
+animation:explode 1.5s ease-out forwards;
+z-index:9999;
+}
+
+@keyframes explode{
+
+0%{
+transform:translate(0,0);
+opacity:1;
+}
+
+100%{
+transform:translate(var(--x),var(--y));
+opacity:0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop controls
+style="position:fixed;top:10px;right:10px;z-index:999;">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section>
+
+<img src="photo1.jpg" class="bg">
+
+<div class="content">
+
+<h1>璇 ❤️</h1>
+
+<h2>24岁生日快乐</h2>
+
+<p>从 2021.03.07 开始</p>
+
+<div class="days" id="loveDays">
+0天
+</div>
+
+<p>你是谁家的臭宝</p>
+<p>当然是我家的。</p>
+
+</div>
+
+</section>
+
+<section>
+
+<img src="photo2.jpg" class="bg">
+
+<div class="content">
+
+<h2>我们的故事</h2>
+
+<p>
+
+2021年3月7日
+
+<br><br>
+
+故事开始于那一天。
+
+<br>
+
+原来会有一个女孩，
+
+<br>
+
+陪我走过这么久的时光。
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<img src="photo3.jpg" class="bg">
+
+<div class="content">
+
+<h2>一起长大</h2>
+
+<p>
+
+一起上课
+
+<br>
+
+一起吃饭
+
+<br>
+
+一起拍照
+
+<br>
+
+一起毕业
+
+<br><br>
+
+那些平凡的日子，
+
+后来都变成了最珍贵的回忆。
+
+</p>
+
+</div>
+
+</section>
+
+<section style="background:linear-gradient(180deg,#020024,#090979,#000000);">
+
+<div class="content">
+
+<h1>24</h1>
+
+<p>
+
+愿你永远健康
+
+<br>
+
+愿你永远快乐
+
+<br>
+
+愿你永远保持善良
+
+<br>
+
+愿你永远拥有热爱生活的勇气
+
+<br>
+
+愿所有期待都有回应
+
+</p>
+
+</div>
+
+</section>
+
+<section style="background:#111;">
+
+<div class="content">
+
+<h2>给璇的一封信</h2>
+
+<p>
+
+今天是你24岁的生日。
+
+<br><br>
+
+从2021年3月7日到现在，
+
+我们已经一起走过了很多很多天。
+
+<br><br>
+
+谢谢你出现在我的生命里。
+
+<br>
+
+谢谢你陪我走过的每一天。
+
+<br><br>
+
+24岁的你，
+
+比刚认识时更加成熟，
+
+也更加闪闪发光。
+
+<br><br>
+
+希望未来每一年，
+
+都能健康、快乐、平安。
+
+<br><br>
+
+生日快乐，璇。
+
+<br><br>
+
+你永远是我最喜欢的宝贝 ❤️
+
+</p>
+
+<a href="#" class="btn"
+onclick="birthdaySurprise();return false;">
+点击领取生日惊喜
+</a>
+
+<div id="giftBox">
+
+❤️ 我会一直陪着你 ❤️
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const startDate=new Date("2021-03-07");
+
+const today=new Date();
+
+const days=Math.floor(
+(today-startDate)/(1000*60*60*24)
+);
+
+document.getElementById("loveDays")
+.innerHTML=days+" 天";
+
+for(let i=0;i<100;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.animationDuration=
+(5+Math.random()*10)+"s";
+
+star.style.opacity=Math.random();
+
+document.body.appendChild(star);
+
+}
+
+function createMeteor(){
+
+let meteor=document.createElement("div");
+
+meteor.className="shooting-star";
+
+meteor.style.left=
+Math.random()*window.innerWidth+"px";
+
+meteor.style.top=
+Math.random()*200+"px";
+
+document.body.appendChild(meteor);
+
+setTimeout(()=>{
+meteor.remove();
+},4000);
+
+}
+
+setInterval(createMeteor,2000);
+
+function createFirework(){
+
+const centerX=
+Math.random()*window.innerWidth;
+
+const centerY=
+Math.random()*window.innerHeight*0.6;
+
+for(let i=0;i<40;i++){
+
+let fw=document.createElement("div");
+
+fw.className="firework";
+
+let angle=Math.random()*Math.PI*2;
+
+let radius=50+Math.random()*120;
+
+fw.style.left=centerX+"px";
+
+fw.style.top=centerY+"px";
+
+fw.style.setProperty(
+"--x",
+Math.cos(angle)*radius+"px"
+);
+
+fw.style.setProperty(
+"--y",
+Math.sin(angle)*radius+"px"
+);
+
+document.body.appendChild(fw);
+
+setTimeout(()=>{
+fw.remove();
+},1500);
+
+}
+
+}
+
+function birthdaySurprise(){
+
+document.getElementById("giftBox")
+.style.display="block";
+
+for(let i=0;i<12;i++){
+
+setTimeout(()=>{
+createFirework();
+},i*400);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
